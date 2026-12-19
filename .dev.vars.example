@@ -1,0 +1,6 @@
+# Copy this file to .dev.vars for local `wrangler dev` development.
+# Never commit .dev.vars with real secrets.
+PROXY_TOKEN=change-me-local-token
+
+# Upstream subscriptions (supports UPSTREAM_<ID>=<url> or UPSTREAMS=id=url,id2=url2 or JSON array)
+UPSTREAM_DEMO=http://127.0.0.1:8788/sub

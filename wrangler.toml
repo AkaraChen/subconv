@@ -1,0 +1,19 @@
+name = "subconv"
+main = "src/index.ts"
+compatibility_date = "2026-12-19"
+
+[vars]
+# Optional defaults (all have graceful defaults if omitted)
+DEFAULT_FETCH_TIMEOUT_MS = "10000"
+MIN_RESPONSE_MS = "800"
+RESPONSE_JITTER_MS = "50"
+DECOY_ROTATE_MS = "3600000"
+# INCLUDE = "HK|JP|SG|US"
+# EXCLUDE = "剩余流量|到期|官网"
+# DECOY_DOMAINS = "edge-a.yourdomain.com,edge-b.yourdomain.com"
+
+# Store sensitive values as Wrangler Secrets (do NOT put secrets in wrangler.toml):
+#   bunx wrangler secret put PROXY_TOKEN
+#   bunx wrangler secret put UPSTREAMS          # or UPSTREAM_PRIMARY / UPSTREAM_BACKUP
+#   bunx wrangler secret put DECOY_SECRET       # optional, falls back to PROXY_TOKEN
+# For local development, copy .dev.vars.example to .dev.vars

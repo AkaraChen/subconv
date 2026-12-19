@@ -1,0 +1,26 @@
+{
+  "name": "subconv",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cloudflare Workers proxy subscription converter template with 3-stage pluggable middleware pipeline (fetch -> convert -> emit).",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "mock-upstream": "bun run scripts/mock-upstream.ts",
+    "deploy": "wrangler deploy",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261217.1",
+    "typescript": "^7.1.2",
+    "wrangler": "^4.176.0"
+  },
+  "dependencies": {
+    "@hono/standard-validator": "^0.4.2",
+    "@subconverter/core": "^0.5.2",
+    "hono": "^5.0.3",
+    "pure-rand": "^8.4.2",
+    "valibot": "^1.6.0"
+  }
+}
